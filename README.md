@@ -57,4 +57,4 @@ tests/e2e.js       browser test
 dist/              finished single HTML file
 ```
 
-© 2026 Luckout. All rights reserved; copying and republishing only with permission (see `LICENSE`).
+© 2026 Luckout. Open source under the MIT License (see `LICENSE`).

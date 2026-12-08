@@ -32,4 +32,4 @@ Abre la página en el navegador y elige **«Añadir a pantalla de inicio»** (Sa
 
 Descarga `dist/luckout.html` y haz doble clic. La información para desarrolladores está en el [README en inglés](README.md#development).
 
-© 2026 Luckout. Todos los derechos reservados; copiar o republicar solo con permiso (ver `LICENSE`).
+© 2026 Luckout. Código abierto bajo la licencia MIT (ver `LICENSE`).

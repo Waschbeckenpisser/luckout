@@ -32,4 +32,4 @@ Die Seite im Browser öffnen und **„Zum Home-Bildschirm“** wählen (Safari: 
 
 `dist/luckout.html` herunterladen und doppelklicken. Infos zur Entwicklung stehen in der [englischen README](README.md#development).
 
-© 2026 Luckout. Alle Rechte vorbehalten; Kopieren und Weiterveröffentlichen nur mit Erlaubnis (siehe `LICENSE`).
+© 2026 Luckout. Open Source unter der MIT-Lizenz (siehe `LICENSE`).

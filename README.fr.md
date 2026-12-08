@@ -32,4 +32,4 @@ Ouvre la page dans le navigateur et choisis **« Sur l’écran d’accueil »**
 
 Télécharge `dist/luckout.html` et double-clique dessus. Les infos de développement sont dans le [README en anglais](README.md#development).
 
-© 2026 Luckout. Tous droits réservés ; copie et republication uniquement avec autorisation (voir `LICENSE`).
+© 2026 Luckout. Open source sous licence MIT (voir `LICENSE`).
